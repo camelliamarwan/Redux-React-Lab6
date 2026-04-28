@@ -1,0 +1,9 @@
+.add-movie-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.add-movie-field--full {
+  grid-column: 1 / -1;
+  margin-bottom: 1.25rem;
+}
